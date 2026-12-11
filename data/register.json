@@ -1,0 +1,2069 @@
+{
+ "meta": {
+  "version": "2.0.0-seed",
+  "compiled": "2026-12-11",
+  "status": "SEED",
+  "note": "Seed extract compiled by hand to exercise the rule engine. Not a copy of the CIB&RC register. Every dose is unverified until checked line by line against CIB&RC 'Major Uses of Pesticides' and the printed leaflet. A null dose means we do not hold a figure: the app then sends the farmer to the label and the KVK. The printed label always governs.",
+  "sources": [
+   "https://ppqs.gov.in/divisions/cib-rc/major-uses-of-pesticides",
+   "https://ppqs.gov.in/divisions/cib-rc/registered-products"
+  ],
+  "registered_formulations_national_estimate": 500
+ },
+ "categories": {
+  "1": {
+   "roman": "I",
+   "label": "Extremely toxic",
+   "hi": "अत्यधिक विषैला",
+   "signal": "POISON",
+   "band": "red",
+   "hex": "#D40511"
+  },
+  "2": {
+   "roman": "II",
+   "label": "Highly toxic",
+   "hi": "बहुत विषैला",
+   "signal": "POISON",
+   "band": "yellow",
+   "hex": "#F2C200"
+  },
+  "3": {
+   "roman": "III",
+   "label": "Moderately toxic",
+   "hi": "मध्यम विषैला",
+   "signal": "DANGER",
+   "band": "blue",
+   "hex": "#0057A8"
+  },
+  "4": {
+   "roman": "IV",
+   "label": "Slightly toxic",
+   "hi": "कम विषैला",
+   "signal": "CAUTION",
+   "band": "green",
+   "hex": "#008A3E"
+  }
+ },
+ "products": [
+  {
+   "id": "monocrotophos-36-sl",
+   "ai": "Monocrotophos",
+   "strength": "36%",
+   "form": "SL",
+   "kind": "insecticide",
+   "cat": 1,
+   "trade": [
+    "Monocil",
+    "Luphos",
+    "Balwan"
+   ],
+   "flags": [
+    "restricted",
+    "hhp"
+   ],
+   "flag_note": "WHO Class Ib (highly hazardous). Not allowed on vegetables. Linked to the 2017 Yavatmal spray poisonings.",
+   "claims": [
+    {
+     "crop": "Cotton",
+     "pests": [
+      "Aphid",
+      "Jassid",
+      "Thrips",
+      "Bollworm"
+     ],
+     "dose": [
+      1000,
+      1250
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      625
+     ],
+     "phi": 15
+    },
+    {
+     "crop": "Gram (Chana)",
+     "pests": [
+      "Pod borer"
+     ],
+     "dose": [
+      500,
+      625
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": 20
+    }
+   ],
+   "flag_note_hi": "WHO श्रेणी Ib (अत्यधिक खतरनाक)। सब्ज़ियों पर अनुमति नहीं। 2017 के यवतमाल छिड़काव ज़हर मामलों से जुड़ा।"
+  },
+  {
+   "id": "chlorpyriphos-20-ec",
+   "ai": "Chlorpyriphos",
+   "strength": "20%",
+   "form": "EC",
+   "kind": "insecticide",
+   "cat": 2,
+   "trade": [
+    "Dursban",
+    "Tricel",
+    "Classic",
+    "Radar"
+   ],
+   "flags": [
+    "eu_mrl_risk"
+   ],
+   "flag_note": "Often found as residue in rejected food exports. Use only on crops written on the label.",
+   "claims": [
+    {
+     "crop": "Cotton",
+     "pests": [
+      "Bollworm",
+      "Aphid",
+      "Jassid"
+     ],
+     "dose": [
+      1000,
+      1500
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      750
+     ],
+     "phi": 21
+    },
+    {
+     "crop": "Gram (Chana)",
+     "pests": [
+      "Cut worm",
+      "Pod borer"
+     ],
+     "dose": [
+      1250,
+      1250
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": 30
+    },
+    {
+     "crop": "Groundnut",
+     "pests": [
+      "White grub",
+      "Termite"
+     ],
+     "dose": [
+      2000,
+      2500
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": null
+    },
+    {
+     "crop": "Wheat",
+     "pests": [
+      "Termite"
+     ],
+     "dose": [
+      2000,
+      2500
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": null
+    }
+   ],
+   "flag_note_hi": "अस्वीकार हुए खाद्य निर्यात में अक्सर इसका अवशेष मिलता है। सिर्फ़ लेबल पर लिखी फसलों पर इस्तेमाल करें।"
+  },
+  {
+   "id": "cypermethrin-10-ec",
+   "ai": "Cypermethrin",
+   "strength": "10%",
+   "form": "EC",
+   "kind": "insecticide",
+   "cat": 2,
+   "trade": [
+    "Cymbush",
+    "Ustaad",
+    "Colt"
+   ],
+   "flags": [
+    "restricted_state"
+   ],
+   "flag_note": "Restricted by Maharashtra after the 2017 Yavatmal poisonings.",
+   "claims": [
+    {
+     "crop": "Cotton",
+     "pests": [
+      "Bollworm",
+      "Jassid",
+      "Aphid",
+      "Whitefly"
+     ],
+     "dose": [
+      500,
+      750
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      750
+     ],
+     "phi": 21
+    },
+    {
+     "crop": "Chilli",
+     "pests": [
+      "Fruit borer",
+      "Thrips"
+     ],
+     "dose": [
+      500,
+      600
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": 7
+    }
+   ],
+   "flag_note_hi": "2017 के यवतमाल ज़हर मामलों के बाद महाराष्ट्र ने सीमित किया।"
+  },
+  {
+   "id": "acephate-75-sp",
+   "ai": "Acephate",
+   "strength": "75%",
+   "form": "SP",
+   "kind": "insecticide",
+   "cat": 2,
+   "trade": [
+    "Asataf",
+    "Starthene",
+    "Lancer Gold"
+   ],
+   "flags": [
+    "restricted_state"
+   ],
+   "flag_note": "Restricted by Maharashtra after the 2017 Yavatmal poisonings.",
+   "claims": [
+    {
+     "crop": "Cotton",
+     "pests": [
+      "Aphid",
+      "Jassid",
+      "Thrips",
+      "Whitefly"
+     ],
+     "dose": [
+      750,
+      1000
+     ],
+     "unit": "g",
+     "water": [
+      500,
+      750
+     ],
+     "phi": 25
+    }
+   ],
+   "flag_note_hi": "2017 के यवतमाल ज़हर मामलों के बाद महाराष्ट्र ने सीमित किया।"
+  },
+  {
+   "id": "profenofos-50-ec",
+   "ai": "Profenofos",
+   "strength": "50%",
+   "form": "EC",
+   "kind": "insecticide",
+   "cat": 2,
+   "trade": [
+    "Curacron",
+    "Carina"
+   ],
+   "flags": [
+    "restricted_state",
+    "eu_mrl_risk"
+   ],
+   "flag_note": "Restricted by Maharashtra after the 2017 Yavatmal poisonings.",
+   "claims": [
+    {
+     "crop": "Cotton",
+     "pests": [
+      "Bollworm",
+      "Whitefly",
+      "Jassid"
+     ],
+     "dose": [
+      1000,
+      1000
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      750
+     ],
+     "phi": 21
+    }
+   ],
+   "flag_note_hi": "2017 के यवतमाल ज़हर मामलों के बाद महाराष्ट्र ने सीमित किया।"
+  },
+  {
+   "id": "quinalphos-25-ec",
+   "ai": "Quinalphos",
+   "strength": "25%",
+   "form": "EC",
+   "kind": "insecticide",
+   "cat": 2,
+   "trade": [
+    "Ekalux",
+    "Quinguard"
+   ],
+   "flags": [],
+   "claims": [
+    {
+     "crop": "Cotton",
+     "pests": [
+      "Bollworm",
+      "Jassid",
+      "Aphid"
+     ],
+     "dose": [
+      1500,
+      2000
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      750
+     ],
+     "phi": 21
+    }
+   ]
+  },
+  {
+   "id": "dimethoate-30-ec",
+   "ai": "Dimethoate",
+   "strength": "30%",
+   "form": "EC",
+   "kind": "insecticide",
+   "cat": 2,
+   "trade": [
+    "Rogor",
+    "Tafgor"
+   ],
+   "flags": [
+    "eu_mrl_risk"
+   ],
+   "claims": [
+    {
+     "crop": "Mustard (Sarson)",
+     "pests": [
+      "Aphid",
+      "Painted bug"
+     ],
+     "dose": [
+      660,
+      660
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": 30
+    },
+    {
+     "crop": "Wheat",
+     "pests": [
+      "Aphid"
+     ],
+     "dose": [
+      660,
+      660
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": 30
+    },
+    {
+     "crop": "Gram (Chana)",
+     "pests": [
+      "Aphid"
+     ],
+     "dose": [
+      660,
+      660
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": 30
+    }
+   ]
+  },
+  {
+   "id": "oxydemeton-methyl-25-ec",
+   "ai": "Oxydemeton-methyl",
+   "strength": "25%",
+   "form": "EC",
+   "kind": "insecticide",
+   "cat": 2,
+   "trade": [
+    "Metasystox"
+   ],
+   "flags": [],
+   "claims": [
+    {
+     "crop": "Mustard (Sarson)",
+     "pests": [
+      "Aphid"
+     ],
+     "dose": null,
+     "unit": "ml",
+     "water": null,
+     "phi": null
+    }
+   ]
+  },
+  {
+   "id": "imidacloprid-178-sl",
+   "ai": "Imidacloprid",
+   "strength": "17.8%",
+   "form": "SL",
+   "kind": "insecticide",
+   "cat": 3,
+   "trade": [
+    "Confidor",
+    "Tatamida",
+    "Media",
+    "Imida"
+   ],
+   "flags": [
+    "bee_risk"
+   ],
+   "flag_note": "Very harmful to bees. Never spray on open flowers in the daytime.",
+   "claims": [
+    {
+     "crop": "Cotton",
+     "pests": [
+      "Aphid",
+      "Jassid",
+      "Thrips",
+      "Whitefly"
+     ],
+     "dose": [
+      100,
+      125
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": 40
+    },
+    {
+     "crop": "Okra (Bhindi)",
+     "pests": [
+      "Aphid",
+      "Jassid",
+      "Whitefly"
+     ],
+     "dose": [
+      100,
+      125
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": 3
+    },
+    {
+     "crop": "Mustard (Sarson)",
+     "pests": [
+      "Aphid"
+     ],
+     "dose": [
+      100,
+      125
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": null
+    },
+    {
+     "crop": "Groundnut",
+     "pests": [
+      "White grub"
+     ],
+     "dose": null,
+     "unit": "ml",
+     "water": null,
+     "phi": null
+    }
+   ],
+   "flag_note_hi": "मधुमक्खियों के लिए बहुत हानिकारक। दिन में खिले फूलों पर कभी न छिड़कें।"
+  },
+  {
+   "id": "thiamethoxam-25-wg",
+   "ai": "Thiamethoxam",
+   "strength": "25%",
+   "form": "WG",
+   "kind": "insecticide",
+   "cat": 3,
+   "trade": [
+    "Actara",
+    "Renova",
+    "Anant"
+   ],
+   "flags": [
+    "bee_risk"
+   ],
+   "flag_note": "Very harmful to bees. Never spray on open flowers in the daytime.",
+   "claims": [
+    {
+     "crop": "Cotton",
+     "pests": [
+      "Aphid",
+      "Jassid",
+      "Thrips",
+      "Whitefly"
+     ],
+     "dose": [
+      100,
+      100
+     ],
+     "unit": "g",
+     "water": [
+      500,
+      500
+     ],
+     "phi": 21
+    },
+    {
+     "crop": "Okra (Bhindi)",
+     "pests": [
+      "Jassid",
+      "Whitefly",
+      "Aphid"
+     ],
+     "dose": [
+      100,
+      100
+     ],
+     "unit": "g",
+     "water": [
+      500,
+      500
+     ],
+     "phi": 5
+    }
+   ],
+   "flag_note_hi": "मधुमक्खियों के लिए बहुत हानिकारक। दिन में खिले फूलों पर कभी न छिड़कें।"
+  },
+  {
+   "id": "acetamiprid-20-sp",
+   "ai": "Acetamiprid",
+   "strength": "20%",
+   "form": "SP",
+   "kind": "insecticide",
+   "cat": 3,
+   "trade": [
+    "Pride",
+    "Manik",
+    "Rekord"
+   ],
+   "flags": [],
+   "claims": [
+    {
+     "crop": "Cotton",
+     "pests": [
+      "Aphid",
+      "Jassid",
+      "Thrips",
+      "Whitefly"
+     ],
+     "dose": [
+      100,
+      100
+     ],
+     "unit": "g",
+     "water": [
+      500,
+      500
+     ],
+     "phi": 30
+    }
+   ]
+  },
+  {
+   "id": "fipronil-5-sc",
+   "ai": "Fipronil",
+   "strength": "5%",
+   "form": "SC",
+   "kind": "insecticide",
+   "cat": 2,
+   "trade": [
+    "Regent",
+    "Fipro",
+    "Jump"
+   ],
+   "flags": [
+    "eu_mrl_risk",
+    "bee_risk"
+   ],
+   "claims": [
+    {
+     "crop": "Rice (Paddy)",
+     "pests": [
+      "Stem borer",
+      "Leaf folder",
+      "BPH"
+     ],
+     "dose": [
+      1000,
+      1500
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": 30
+    }
+   ]
+  },
+  {
+   "id": "spinosad-45-sc",
+   "ai": "Spinosad",
+   "strength": "45%",
+   "form": "SC",
+   "kind": "insecticide",
+   "cat": 4,
+   "trade": [
+    "Tracer",
+    "Spintor"
+   ],
+   "flags": [],
+   "claims": [
+    {
+     "crop": "Cotton",
+     "pests": [
+      "Bollworm",
+      "Spodoptera"
+     ],
+     "dose": [
+      150,
+      180
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      750
+     ],
+     "phi": 21
+    },
+    {
+     "crop": "Chilli",
+     "pests": [
+      "Fruit borer",
+      "Thrips"
+     ],
+     "dose": [
+      160,
+      200
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": 3
+    }
+   ]
+  },
+  {
+   "id": "emamectin-benzoate-5-sg",
+   "ai": "Emamectin benzoate",
+   "strength": "5%",
+   "form": "SG",
+   "kind": "insecticide",
+   "cat": 3,
+   "trade": [
+    "Proclaim",
+    "Missile",
+    "EM-1"
+   ],
+   "flags": [],
+   "claims": [
+    {
+     "crop": "Cotton",
+     "pests": [
+      "Bollworm",
+      "Spodoptera"
+     ],
+     "dose": [
+      200,
+      220
+     ],
+     "unit": "g",
+     "water": [
+      500,
+      750
+     ],
+     "phi": 21
+    },
+    {
+     "crop": "Gram (Chana)",
+     "pests": [
+      "Pod borer"
+     ],
+     "dose": [
+      200,
+      220
+     ],
+     "unit": "g",
+     "water": [
+      500,
+      500
+     ],
+     "phi": null
+    },
+    {
+     "crop": "Chilli",
+     "pests": [
+      "Fruit borer",
+      "Thrips",
+      "Mite"
+     ],
+     "dose": [
+      200,
+      200
+     ],
+     "unit": "g",
+     "water": [
+      500,
+      500
+     ],
+     "phi": 5
+    }
+   ]
+  },
+  {
+   "id": "chlorantraniliprole-185-sc",
+   "ai": "Chlorantraniliprole",
+   "strength": "18.5%",
+   "form": "SC",
+   "kind": "insecticide",
+   "cat": 4,
+   "trade": [
+    "Coragen",
+    "Cover"
+   ],
+   "flags": [],
+   "claims": [
+    {
+     "crop": "Cotton",
+     "pests": [
+      "Bollworm",
+      "Spodoptera"
+     ],
+     "dose": [
+      150,
+      150
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      750
+     ],
+     "phi": 21
+    },
+    {
+     "crop": "Gram (Chana)",
+     "pests": [
+      "Pod borer"
+     ],
+     "dose": null,
+     "unit": "ml",
+     "water": null,
+     "phi": null
+    },
+    {
+     "crop": "Rice (Paddy)",
+     "pests": [
+      "Stem borer",
+      "Leaf folder"
+     ],
+     "dose": [
+      150,
+      150
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": 30
+    }
+   ]
+  },
+  {
+   "id": "indoxacarb-145-sc",
+   "ai": "Indoxacarb",
+   "strength": "14.5%",
+   "form": "SC",
+   "kind": "insecticide",
+   "cat": 3,
+   "trade": [
+    "Avaunt",
+    "King Doxa"
+   ],
+   "flags": [],
+   "claims": [
+    {
+     "crop": "Cotton",
+     "pests": [
+      "Bollworm",
+      "Spodoptera"
+     ],
+     "dose": [
+      333,
+      500
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      750
+     ],
+     "phi": 21
+    },
+    {
+     "crop": "Gram (Chana)",
+     "pests": [
+      "Pod borer"
+     ],
+     "dose": [
+      333,
+      333
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": 15
+    }
+   ]
+  },
+  {
+   "id": "mancozeb-75-wp",
+   "ai": "Mancozeb",
+   "strength": "75%",
+   "form": "WP",
+   "kind": "fungicide",
+   "cat": 4,
+   "trade": [
+    "Dithane M-45",
+    "Indofil M-45",
+    "Uthane"
+   ],
+   "flags": [
+    "eu_mrl_risk"
+   ],
+   "claims": [
+    {
+     "crop": "Wheat",
+     "pests": [
+      "Rust",
+      "Leaf blight"
+     ],
+     "dose": [
+      2000,
+      2500
+     ],
+     "unit": "g",
+     "water": [
+      500,
+      750
+     ],
+     "phi": 30
+    },
+    {
+     "crop": "Groundnut",
+     "pests": [
+      "Tikka (leaf spot)",
+      "Rust",
+      "Collar rot"
+     ],
+     "dose": [
+      2000,
+      2000
+     ],
+     "unit": "g",
+     "water": [
+      500,
+      500
+     ],
+     "phi": 30
+    },
+    {
+     "crop": "Mustard (Sarson)",
+     "pests": [
+      "Alternaria blight",
+      "Leaf blight",
+      "White rust"
+     ],
+     "dose": null,
+     "unit": "g",
+     "water": null,
+     "phi": null
+    },
+    {
+     "crop": "Guar (Cluster bean)",
+     "pests": [
+      "Leaf spot"
+     ],
+     "dose": null,
+     "unit": "g",
+     "water": null,
+     "phi": null
+    },
+    {
+     "crop": "Moong (Green gram)",
+     "pests": [
+      "Leaf spot"
+     ],
+     "dose": null,
+     "unit": "g",
+     "water": null,
+     "phi": null
+    },
+    {
+     "crop": "Chilli",
+     "pests": [
+      "Die-back",
+      "Fruit rot",
+      "Leaf spot"
+     ],
+     "dose": [
+      2000,
+      2500
+     ],
+     "unit": "g",
+     "water": [
+      500,
+      750
+     ],
+     "phi": 7
+    }
+   ]
+  },
+  {
+   "id": "carbendazim-50-wp",
+   "ai": "Carbendazim",
+   "strength": "50%",
+   "form": "WP",
+   "kind": "fungicide",
+   "cat": 4,
+   "trade": [
+    "Bavistin",
+    "Dhanustin",
+    "Jkstin"
+   ],
+   "flags": [
+    "eu_mrl_risk"
+   ],
+   "claims": [
+    {
+     "crop": "Wheat",
+     "pests": [
+      "Loose smut",
+      "Seed rot"
+     ],
+     "dose": [
+      1000,
+      1000
+     ],
+     "unit": "g",
+     "water": [
+      500,
+      500
+     ],
+     "phi": null
+    },
+    {
+     "crop": "Gram (Chana)",
+     "pests": [
+      "Wilt",
+      "Root rot"
+     ],
+     "dose": [
+      1000,
+      1000
+     ],
+     "unit": "g",
+     "water": [
+      500,
+      500
+     ],
+     "phi": null
+    },
+    {
+     "crop": "Groundnut",
+     "pests": [
+      "Tikka (leaf spot)",
+      "Collar rot"
+     ],
+     "dose": [
+      500,
+      500
+     ],
+     "unit": "g",
+     "water": [
+      500,
+      500
+     ],
+     "phi": null
+    },
+    {
+     "crop": "Mustard (Sarson)",
+     "pests": [
+      "Stem rot"
+     ],
+     "dose": null,
+     "unit": "g",
+     "water": null,
+     "phi": null
+    },
+    {
+     "crop": "Moong (Green gram)",
+     "pests": [
+      "Leaf spot"
+     ],
+     "dose": null,
+     "unit": "g",
+     "water": null,
+     "phi": null
+    }
+   ]
+  },
+  {
+   "id": "carbendazim-12-mancozeb-63-wp",
+   "ai": "Carbendazim 12% + Mancozeb 63%",
+   "strength": "75%",
+   "form": "WP",
+   "kind": "fungicide",
+   "cat": 4,
+   "trade": [
+    "Saaf",
+    "Companion",
+    "Sixer"
+   ],
+   "flags": [
+    "combination"
+   ],
+   "flag_note": "Combination product. It needs its own registration – both chemicals being approved separately is not enough.",
+   "claims": [
+    {
+     "crop": "Wheat",
+     "pests": [
+      "Rust",
+      "Leaf blight"
+     ],
+     "dose": [
+      1500,
+      2000
+     ],
+     "unit": "g",
+     "water": [
+      500,
+      750
+     ],
+     "phi": null
+    }
+   ],
+   "flag_note_hi": "मिश्रित दवा। इसका अलग पंजीकरण ज़रूरी है – दोनों रसायनों का अलग-अलग मंज़ूर होना काफ़ी नहीं।"
+  },
+  {
+   "id": "propiconazole-25-ec",
+   "ai": "Propiconazole",
+   "strength": "25%",
+   "form": "EC",
+   "kind": "fungicide",
+   "cat": 3,
+   "trade": [
+    "Tilt",
+    "Bumper",
+    "Zerox"
+   ],
+   "flags": [],
+   "claims": [
+    {
+     "crop": "Wheat",
+     "pests": [
+      "Rust",
+      "Powdery mildew",
+      "Leaf blight"
+     ],
+     "dose": [
+      500,
+      500
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": 35
+    },
+    {
+     "crop": "Groundnut",
+     "pests": [
+      "Rust",
+      "Leaf spot",
+      "Tikka (leaf spot)"
+     ],
+     "dose": [
+      500,
+      500
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": null
+    }
+   ]
+  },
+  {
+   "id": "hexaconazole-5-ec",
+   "ai": "Hexaconazole",
+   "strength": "5%",
+   "form": "EC",
+   "kind": "fungicide",
+   "cat": 4,
+   "trade": [
+    "Contaf",
+    "Sitara",
+    "Hexzol"
+   ],
+   "flags": [],
+   "claims": [
+    {
+     "crop": "Rice (Paddy)",
+     "pests": [
+      "Sheath blight"
+     ],
+     "dose": [
+      1000,
+      1000
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": 30
+    }
+   ]
+  },
+  {
+   "id": "tebuconazole-259-ec",
+   "ai": "Tebuconazole",
+   "strength": "25.9%",
+   "form": "EC",
+   "kind": "fungicide",
+   "cat": 3,
+   "trade": [
+    "Folicur",
+    "Torque"
+   ],
+   "flags": [
+    "eu_mrl_risk"
+   ],
+   "claims": [
+    {
+     "crop": "Wheat",
+     "pests": [
+      "Rust",
+      "Loose smut"
+     ],
+     "dose": [
+      750,
+      1000
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      750
+     ],
+     "phi": null
+    },
+    {
+     "crop": "Groundnut",
+     "pests": [
+      "Leaf spot",
+      "Rust",
+      "Tikka (leaf spot)"
+     ],
+     "dose": [
+      750,
+      750
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": null
+    }
+   ]
+  },
+  {
+   "id": "azoxystrobin-23-sc",
+   "ai": "Azoxystrobin",
+   "strength": "23%",
+   "form": "SC",
+   "kind": "fungicide",
+   "cat": 4,
+   "trade": [
+    "Amistar",
+    "Mirador"
+   ],
+   "flags": [],
+   "claims": [
+    {
+     "crop": "Chilli",
+     "pests": [
+      "Die-back",
+      "Fruit rot"
+     ],
+     "dose": [
+      500,
+      500
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": 5
+    }
+   ]
+  },
+  {
+   "id": "copper-oxychloride-50-wp",
+   "ai": "Copper oxychloride",
+   "strength": "50%",
+   "form": "WP",
+   "kind": "fungicide",
+   "cat": 3,
+   "trade": [
+    "Blitox",
+    "Fytolan",
+    "Blue Copper"
+   ],
+   "flags": [],
+   "claims": [
+    {
+     "crop": "Guar (Cluster bean)",
+     "pests": [
+      "Bacterial blight"
+     ],
+     "dose": null,
+     "unit": "g",
+     "water": null,
+     "phi": null
+    },
+    {
+     "crop": "Chilli",
+     "pests": [
+      "Die-back",
+      "Leaf spot",
+      "Bacterial spot"
+     ],
+     "dose": [
+      2500,
+      3000
+     ],
+     "unit": "g",
+     "water": [
+      500,
+      750
+     ],
+     "phi": 7
+    }
+   ]
+  },
+  {
+   "id": "sulphur-80-wg",
+   "ai": "Sulphur",
+   "strength": "80%",
+   "form": "WG",
+   "kind": "fungicide",
+   "cat": 4,
+   "trade": [
+    "Sulfex",
+    "Cosavet",
+    "Microsul"
+   ],
+   "flags": [],
+   "claims": [
+    {
+     "crop": "Mustard (Sarson)",
+     "pests": [
+      "Powdery mildew",
+      "Mite"
+     ],
+     "dose": [
+      2000,
+      2500
+     ],
+     "unit": "g",
+     "water": [
+      500,
+      750
+     ],
+     "phi": null
+    },
+    {
+     "crop": "Gram (Chana)",
+     "pests": [
+      "Powdery mildew"
+     ],
+     "dose": [
+      2000,
+      2500
+     ],
+     "unit": "g",
+     "water": [
+      500,
+      500
+     ],
+     "phi": null
+    },
+    {
+     "crop": "Guar (Cluster bean)",
+     "pests": [
+      "Powdery mildew"
+     ],
+     "dose": null,
+     "unit": "g",
+     "water": null,
+     "phi": null
+    }
+   ]
+  },
+  {
+   "id": "metalaxyl-8-mancozeb-64-wp",
+   "ai": "Metalaxyl 8% + Mancozeb 64%",
+   "strength": "72%",
+   "form": "WP",
+   "kind": "fungicide",
+   "cat": 4,
+   "trade": [
+    "Ridomil Gold",
+    "Matco"
+   ],
+   "flags": [
+    "combination"
+   ],
+   "claims": [
+    {
+     "crop": "Bajra (Pearl millet)",
+     "pests": [
+      "Downy mildew"
+     ],
+     "dose": [
+      2000,
+      2000
+     ],
+     "unit": "g",
+     "water": [
+      500,
+      500
+     ],
+     "phi": null
+    },
+    {
+     "crop": "Mustard (Sarson)",
+     "pests": [
+      "White rust"
+     ],
+     "dose": null,
+     "unit": "g",
+     "water": null,
+     "phi": null
+    },
+    {
+     "crop": "Potato",
+     "pests": [
+      "Late blight"
+     ],
+     "dose": [
+      2500,
+      2500
+     ],
+     "unit": "g",
+     "water": [
+      500,
+      750
+     ],
+     "phi": null
+    }
+   ]
+  },
+  {
+   "id": "glyphosate-41-sl",
+   "ai": "Glyphosate",
+   "strength": "41%",
+   "form": "SL",
+   "kind": "herbicide",
+   "cat": 4,
+   "trade": [
+    "Roundup",
+    "Glycel",
+    "Weedoff"
+   ],
+   "flags": [
+    "restricted"
+   ],
+   "flag_note": "Use restricted to Pest Control Operators. Not for spraying in a standing food crop.",
+   "claims": [
+    {
+     "crop": "Non-crop area",
+     "pests": [
+      "Annual and perennial weeds"
+     ],
+     "dose": [
+      3000,
+      4000
+     ],
+     "unit": "ml",
+     "water": [
+      400,
+      500
+     ],
+     "phi": null
+    },
+    {
+     "crop": "Tea",
+     "pests": [
+      "Weeds"
+     ],
+     "dose": [
+      2000,
+      3000
+     ],
+     "unit": "ml",
+     "water": [
+      400,
+      500
+     ],
+     "phi": null
+    }
+   ],
+   "flag_note_hi": "सिर्फ़ पेस्ट कंट्रोल ऑपरेटर के लिए सीमित। खड़ी खाद्य फसल में छिड़कने के लिए नहीं।"
+  },
+  {
+   "id": "24d-amine-58-sl",
+   "ai": "2,4-D Amine salt",
+   "strength": "58%",
+   "form": "SL",
+   "kind": "herbicide",
+   "cat": 3,
+   "trade": [
+    "Weedmar",
+    "2,4-D"
+   ],
+   "flags": [
+    "drift_risk"
+   ],
+   "flag_note": "Drifts in wind and badly damages mustard, gram, cotton and vegetables nearby. Never spray in wind. Never reuse the sprayer on a broadleaf crop.",
+   "claims": [
+    {
+     "crop": "Wheat",
+     "pests": [
+      "Broadleaf weeds (Bathua, Senji)"
+     ],
+     "dose": [
+      850,
+      1700
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": null
+    }
+   ],
+   "flag_note_hi": "हवा में उड़कर पास की सरसों, चना, कपास और सब्ज़ियों को बहुत नुकसान करता है। हवा में कभी न छिड़कें। वही पंप चौड़ी पत्ती वाली फसल पर दोबारा इस्तेमाल न करें।"
+  },
+  {
+   "id": "pendimethalin-30-ec",
+   "ai": "Pendimethalin",
+   "strength": "30%",
+   "form": "EC",
+   "kind": "herbicide",
+   "cat": 3,
+   "trade": [
+    "Stomp",
+    "Dost",
+    "Pendi"
+   ],
+   "flags": [],
+   "claims": [
+    {
+     "crop": "Wheat",
+     "pests": [
+      "Weeds (pre-emergence)"
+     ],
+     "dose": [
+      3300,
+      3300
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      750
+     ],
+     "phi": null
+    },
+    {
+     "crop": "Gram (Chana)",
+     "pests": [
+      "Weeds (pre-emergence)"
+     ],
+     "dose": [
+      3300,
+      3300
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      750
+     ],
+     "phi": null
+    },
+    {
+     "crop": "Groundnut",
+     "pests": [
+      "Weeds (pre-emergence)"
+     ],
+     "dose": [
+      3300,
+      3300
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      750
+     ],
+     "phi": null
+    }
+   ]
+  },
+  {
+   "id": "sulfosulfuron-75-wg",
+   "ai": "Sulfosulfuron",
+   "strength": "75%",
+   "form": "WG",
+   "kind": "herbicide",
+   "cat": 4,
+   "trade": [
+    "Leader",
+    "Sulfo"
+   ],
+   "flags": [],
+   "claims": [
+    {
+     "crop": "Wheat",
+     "pests": [
+      "Gulli danda (Phalaris minor)",
+      "Weeds"
+     ],
+     "dose": [
+      33,
+      33
+     ],
+     "unit": "g",
+     "water": [
+      300,
+      375
+     ],
+     "phi": null
+    }
+   ]
+  },
+  {
+   "id": "clodinafop-15-wp",
+   "ai": "Clodinafop propargyl",
+   "strength": "15%",
+   "form": "WP",
+   "kind": "herbicide",
+   "cat": 4,
+   "trade": [
+    "Topik",
+    "Point"
+   ],
+   "flags": [],
+   "claims": [
+    {
+     "crop": "Wheat",
+     "pests": [
+      "Gulli danda (Phalaris minor)",
+      "Grassy weeds"
+     ],
+     "dose": [
+      400,
+      400
+     ],
+     "unit": "g",
+     "water": [
+      300,
+      375
+     ],
+     "phi": null
+    }
+   ]
+  },
+  {
+   "id": "metribuzin-70-wp",
+   "ai": "Metribuzin",
+   "strength": "70%",
+   "form": "WP",
+   "kind": "herbicide",
+   "cat": 3,
+   "trade": [
+    "Sencor",
+    "Tata Metri"
+   ],
+   "flags": [],
+   "claims": [
+    {
+     "crop": "Wheat",
+     "pests": [
+      "Broadleaf and grassy weeds"
+     ],
+     "dose": [
+      250,
+      250
+     ],
+     "unit": "g",
+     "water": [
+      500,
+      500
+     ],
+     "phi": null
+    }
+   ]
+  },
+  {
+   "id": "imazethapyr-10-sl",
+   "ai": "Imazethapyr",
+   "strength": "10%",
+   "form": "SL",
+   "kind": "herbicide",
+   "cat": 4,
+   "trade": [
+    "Pursuit",
+    "Imaze"
+   ],
+   "flags": [],
+   "claims": [
+    {
+     "crop": "Groundnut",
+     "pests": [
+      "Weeds"
+     ],
+     "dose": [
+      1000,
+      1000
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": null
+    },
+    {
+     "crop": "Moong (Green gram)",
+     "pests": [
+      "Weeds"
+     ],
+     "dose": [
+      1000,
+      1000
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": null
+    }
+   ]
+  },
+  {
+   "id": "chlorimuron-ethyl-25-wp",
+   "ai": "Chlorimuron ethyl",
+   "strength": "25%",
+   "form": "WP",
+   "kind": "herbicide",
+   "cat": 4,
+   "trade": [
+    "Clorim"
+   ],
+   "flags": [
+    "enforcement_history"
+   ],
+   "flag_note": "Rajasthan suspended a maker's licence after a misbranded batch of this product. Check the maker's name with extra care.",
+   "claims": [
+    {
+     "crop": "Rice (Paddy)",
+     "pests": [
+      "Broadleaf weeds",
+      "Sedges"
+     ],
+     "dose": [
+      36,
+      36
+     ],
+     "unit": "g",
+     "water": [
+      500,
+      500
+     ],
+     "phi": null
+    }
+   ],
+   "flag_note_hi": "इस दवा के एक गलत लेबल वाले बैच के बाद राजस्थान ने एक कंपनी का लाइसेंस निलंबित किया। निर्माता का नाम ध्यान से जाँचें।"
+  },
+  {
+   "id": "atrazine-50-wp",
+   "ai": "Atrazine",
+   "strength": "50%",
+   "form": "WP",
+   "kind": "herbicide",
+   "cat": 4,
+   "trade": [
+    "Atratop",
+    "Solaro"
+   ],
+   "flags": [],
+   "claims": [
+    {
+     "crop": "Bajra (Pearl millet)",
+     "pests": [
+      "Weeds (pre-emergence)"
+     ],
+     "dose": [
+      500,
+      1000
+     ],
+     "unit": "g",
+     "water": [
+      500,
+      750
+     ],
+     "phi": null
+    },
+    {
+     "crop": "Maize",
+     "pests": [
+      "Weeds (pre-emergence)"
+     ],
+     "dose": [
+      1000,
+      2000
+     ],
+     "unit": "g",
+     "water": [
+      500,
+      750
+     ],
+     "phi": null
+    }
+   ]
+  },
+  {
+   "id": "paraquat-dichloride-24-sl",
+   "ai": "Paraquat dichloride",
+   "strength": "24%",
+   "form": "SL",
+   "kind": "herbicide",
+   "cat": 2,
+   "trade": [
+    "Gramoxone",
+    "Uniquat"
+   ],
+   "flags": [
+    "hhp",
+    "restricted"
+   ],
+   "flag_note": "No antidote. Swallowing a small amount usually kills, and there is no treatment. Never pour into a drinking bottle.",
+   "claims": [
+    {
+     "crop": "Non-crop area",
+     "pests": [
+      "Weeds"
+     ],
+     "dose": [
+      2500,
+      2500
+     ],
+     "unit": "ml",
+     "water": [
+      500,
+      500
+     ],
+     "phi": null
+    }
+   ],
+   "flag_note_hi": "कोई इलाज (एंटीडोट) नहीं। थोड़ा सा निगलने से भी आमतौर पर मौत हो जाती है। पानी की बोतल में कभी न डालें।"
+  }
+ ],
+ "banned": {
+  "note": "Compiled from CIB&RC orders on pesticides banned, refused registration or restricted in India. Not verified line by line. Check the latest CIB&RC notification before relying on it.",
+  "source": "https://ppqs.gov.in/divisions/cib-rc",
+  "verified": false,
+  "banned_for_use": [
+   "Alachlor",
+   "Aldicarb",
+   "Aldrin",
+   "Benzene Hexachloride",
+   "Benomyl",
+   "Calcium Cyanide",
+   "Carbaryl",
+   "Chlorbenzilate",
+   "Chlordane",
+   "Chlorofenvinphos",
+   "Copper Acetoarsenite",
+   "Dibromochloropropane",
+   "Dieldrin",
+   "Diazinon",
+   "Endrin",
+   "Ethyl Mercury Chloride",
+   "Ethyl Parathion",
+   "Ethylene Dibromide",
+   "Fenarimol",
+   "Fenthion",
+   "Heptachlor",
+   "Linuron",
+   "Lindane",
+   "Maleic Hydrazide",
+   "Menazon",
+   "Methomyl",
+   "Methoxy Ethyl Mercury Chloride",
+   "Metoxuron",
+   "Nitrofen",
+   "Paradichlorobenzene",
+   "Pentachloronitrobenzene",
+   "Pentachlorophenol",
+   "Phenyl Mercury Acetate",
+   "Phorate",
+   "Phosphamidon",
+   "Sodium Methane Arsonate",
+   "Tetradifon",
+   "Thiometon",
+   "Toxaphene",
+   "Triazophos",
+   "Trichloroacetic Acid",
+   "Trichlorfon",
+   "Tridemorph",
+   "Trifluralin",
+   "Endosulfan",
+   "Dichlorvos",
+   "Carbofuran",
+   "Dicofol",
+   "Dinocap",
+   "Methyl Parathion"
+  ],
+  "restricted": [
+   "Monocrotophos",
+   "Paraquat dichloride",
+   "DDT",
+   "Aluminium Phosphide",
+   "Captafol",
+   "Cypermethrin",
+   "Dazomet",
+   "Methyl Bromide",
+   "Sodium Cyanide",
+   "Fenitrothion",
+   "Diuron",
+   "Ethephon",
+   "Glyphosate"
+  ],
+  "why": {
+   "banned_for_use": {
+    "en": "Banned for use in India. Do not buy, sell or spray it.",
+    "hi": "भारत में प्रतिबंधित। न खरीदें, न बेचें, न छिड़कें।"
+   },
+   "restricted": {
+    "en": "Restricted. Only for certain crops, uses or trained operators. Ask before you buy.",
+    "hi": "सीमित उपयोग। सिर्फ़ कुछ फसलों, कामों या प्रशिक्षित व्यक्ति के लिए। खरीदने से पहले पूछें।"
+   }
+  }
+ },
+ "ppe": {
+  "1": {
+   "en": [
+    "Full body cover",
+    "Chemical-proof gloves",
+    "Goggles or face shield",
+    "Proper mask (respirator)",
+    "Rubber boots",
+    "Never spray alone"
+   ],
+   "hi": [
+    "पूरा शरीर ढकें",
+    "रसायन-रोधी दस्ताने",
+    "चश्मा या फेस शील्ड",
+    "सही मास्क (रेस्पिरेटर)",
+    "रबर के जूते",
+    "कभी अकेले छिड़काव न करें"
+   ]
+  },
+  "2": {
+   "en": [
+    "Long sleeves and full trousers",
+    "Chemical-proof gloves",
+    "Goggles",
+    "Nose and mouth mask",
+    "Closed shoes"
+   ],
+   "hi": [
+    "पूरी बाँह के कपड़े और पूरी पैंट",
+    "रसायन-रोधी दस्ताने",
+    "चश्मा",
+    "नाक-मुँह का मास्क",
+    "बंद जूते"
+   ]
+  },
+  "3": {
+   "en": [
+    "Long sleeves and full trousers",
+    "Gloves",
+    "Nose and mouth mask",
+    "Closed shoes"
+   ],
+   "hi": [
+    "पूरी बाँह के कपड़े और पूरी पैंट",
+    "दस्ताने",
+    "नाक-मुँह का मास्क",
+    "बंद जूते"
+   ]
+  },
+  "4": {
+   "en": [
+    "Long sleeves and full trousers",
+    "Gloves",
+    "Closed shoes"
+   ],
+   "hi": [
+    "पूरी बाँह के कपड़े और पूरी पैंट",
+    "दस्ताने",
+    "बंद जूते"
+   ]
+  }
+ },
+ "flags": {
+  "hhp": {
+   "en": "Highly hazardous",
+   "hi": "अत्यधिक खतरनाक"
+  },
+  "restricted": {
+   "en": "Restricted use",
+   "hi": "सीमित उपयोग"
+  },
+  "restricted_state": {
+   "en": "Restricted in some states",
+   "hi": "कुछ राज्यों में सीमित"
+  },
+  "eu_mrl_risk": {
+   "en": "Residue risk for export",
+   "hi": "निर्यात में अवशेष का खतरा"
+  },
+  "bee_risk": {
+   "en": "Kills bees",
+   "hi": "मधुमक्खियों के लिए घातक"
+  },
+  "drift_risk": {
+   "en": "Drifts to nearby crops",
+   "hi": "हवा से पास की फसल खराब"
+  },
+  "combination": {
+   "en": "Mixed product",
+   "hi": "मिश्रित दवा"
+  },
+  "enforcement_history": {
+   "en": "Past misbranding case",
+   "hi": "पहले गलत लेबल का मामला"
+  }
+ },
+ "pest_hi": {
+  "Aphid": "माहू",
+  "Painted bug": "चितकबरा कीड़ा",
+  "Pod borer": "फली छेदक",
+  "Cut worm": "कटुआ",
+  "White grub": "सफेद लट",
+  "Termite": "दीमक",
+  "Rust": "रतुआ",
+  "Leaf blight": "पत्ती झुलसा",
+  "Loose smut": "कंडुआ",
+  "Seed rot": "बीज सड़न",
+  "Wilt": "उकठा",
+  "Root rot": "जड़ सड़न",
+  "Tikka (leaf spot)": "टिक्का",
+  "Collar rot": "कॉलर रॉट",
+  "Stem rot": "तना सड़न",
+  "Leaf spot": "पत्ती धब्बा",
+  "Powdery mildew": "छाछ्या",
+  "Mite": "माइट (मकड़ी)",
+  "Downy mildew": "जोगिया / हरित बाली",
+  "White rust": "सफेद रतुआ",
+  "Alternaria blight": "झुलसा",
+  "Bacterial blight": "जीवाणु झुलसा",
+  "Weeds (pre-emergence)": "खरपतवार (उगने से पहले)",
+  "Weeds": "खरपतवार",
+  "Broadleaf weeds (Bathua, Senji)": "चौड़ी पत्ती खरपतवार (बथुआ, सेंजी)",
+  "Gulli danda (Phalaris minor)": "गुल्ली डंडा",
+  "Grassy weeds": "घास वाले खरपतवार",
+  "Broadleaf and grassy weeds": "चौड़ी पत्ती व घास खरपतवार",
+  "Jassid": "हरा तेला",
+  "Whitefly": "सफेद मक्खी",
+  "Thrips": "थ्रिप्स",
+  "Bollworm": "सुंडी (बॉलवर्म)",
+  "Fruit borer": "फल छेदक"
+ }
+}

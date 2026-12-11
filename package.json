@@ -1,0 +1,8 @@
+{
+  "name": "jaanch",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Jaanch – crop doctor, pesticide pack check, safe dose and alerts for Jhunjhunu farmers.",
+  "type": "module",
+  "engines": { "node": ">=18" }
+}

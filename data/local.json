@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "area": "Jhunjhunu district, Rajasthan",
+    "zone": "Agro-climatic Zone IIa (Transitional Plain of Inland Drainage)",
+    "note": "Pilot data for Jhunjhunu. Crop calendar and town positions are approximate. Check with KVK Jhunjhunu / the local Agriculture Supervisor."
+  },
+  "crops": [
+    { "id": "mustard",   "en": "Mustard",   "hi": "सरसों",   "icon": "🌼", "season": "rabi",   "months": [10,11,12,1,2,3],  "reg": "Mustard (Sarson)" },
+    { "id": "wheat",     "en": "Wheat",     "hi": "गेहूँ",    "icon": "🌾", "season": "rabi",   "months": [11,12,1,2,3,4],   "reg": "Wheat" },
+    { "id": "gram",      "en": "Gram (Chana)", "hi": "चना",  "icon": "🫘", "season": "rabi",   "months": [10,11,12,1,2,3],  "reg": "Gram (Chana)" },
+    { "id": "bajra",     "en": "Bajra",     "hi": "बाजरा",   "icon": "🌽", "season": "kharif", "months": [6,7,8,9,10],      "reg": "Bajra (Pearl millet)" },
+    { "id": "moong",     "en": "Moong",     "hi": "मूँग",     "icon": "🫛", "season": "kharif", "months": [7,8,9,10],        "reg": "Moong (Green gram)" },
+    { "id": "guar",      "en": "Guar",      "hi": "ग्वार",    "icon": "🌱", "season": "kharif", "months": [7,8,9,10,11],     "reg": "Guar (Cluster bean)" },
+    { "id": "groundnut", "en": "Groundnut", "hi": "मूँगफली",  "icon": "🥜", "season": "kharif", "months": [6,7,8,9,10,11],   "reg": "Groundnut" }
+  ],
+  "places": [
+    { "id": "jhunjhunu",   "en": "Jhunjhunu",    "hi": "झुंझुनूं",     "lat": 28.128, "lon": 75.399 },
+    { "id": "pilani",      "en": "Pilani",       "hi": "पिलानी",      "lat": 28.367, "lon": 75.604 },
+    { "id": "chirawa",     "en": "Chirawa",      "hi": "चिड़ावा",      "lat": 28.244, "lon": 75.646 },
+    { "id": "surajgarh",   "en": "Surajgarh",    "hi": "सूरजगढ़",      "lat": 28.313, "lon": 75.737 },
+    { "id": "buhana",      "en": "Buhana",       "hi": "बुहाना",       "lat": 28.188, "lon": 75.990 },
+    { "id": "singhana",    "en": "Singhana",     "hi": "सिंघाना",      "lat": 28.098, "lon": 75.850 },
+    { "id": "khetri",      "en": "Khetri",       "hi": "खेतड़ी",       "lat": 27.985, "lon": 75.787 },
+    { "id": "udaipurwati", "en": "Udaipurwati",  "hi": "उदयपुरवाटी",  "lat": 27.733, "lon": 75.475 },
+    { "id": "gudhagorji",  "en": "Gudha Gorji",  "hi": "गुढ़ा गौड़जी",  "lat": 27.880, "lon": 75.580 },
+    { "id": "nawalgarh",   "en": "Nawalgarh",    "hi": "नवलगढ़",       "lat": 27.852, "lon": 75.274 },
+    { "id": "mukundgarh",  "en": "Mukundgarh",   "hi": "मुकुंदगढ़",     "lat": 27.950, "lon": 75.217 },
+    { "id": "mandawa",     "en": "Mandawa",      "hi": "मंडावा",       "lat": 28.055, "lon": 75.149 },
+    { "id": "bissau",      "en": "Bissau",       "hi": "बिसाऊ",       "lat": 28.243, "lon": 75.080 },
+    { "id": "malsisar",    "en": "Malsisar",     "hi": "मलसीसर",      "lat": 28.297, "lon": 75.390 }
+  ],
+  "parts": [
+    { "id": "leaf",   "en": "Leaves",          "hi": "पत्ते",           "icon": "🍃" },
+    { "id": "stem",   "en": "Stem",            "hi": "तना",            "icon": "🪵" },
+    { "id": "flower", "en": "Flowers / ears",  "hi": "फूल / बाली",      "icon": "🌸" },
+    { "id": "pod",    "en": "Pods / grain",    "hi": "फली / दाना",      "icon": "🫛" },
+    { "id": "root",   "en": "Roots / whole plant", "hi": "जड़ / पूरा पौधा", "icon": "🌱" }
+  ],
+  "symptoms": [
+    { "id": "insects",        "icon": "🐜", "en": "Small insects in groups",        "hi": "छोटे-छोटे कीड़े झुंड में" },
+    { "id": "whitefly",       "icon": "🦟", "en": "Tiny white flies under leaves",  "hi": "पत्तों के नीचे छोटी सफेद मक्खियाँ" },
+    { "id": "caterpillar",    "icon": "🐛", "en": "Caterpillar / worm",             "hi": "इल्ली / सुंडी" },
+    { "id": "holes",          "icon": "🕳️", "en": "Holes or eaten parts",           "hi": "छेद या कटे-खाए हिस्से" },
+    { "id": "bugs_colored",   "icon": "🪲", "en": "Black-orange striped bugs",      "hi": "काले-नारंगी धारीदार कीड़े" },
+    { "id": "white_grub",     "icon": "🪱", "en": "Fat white curved grubs in soil",  "hi": "मिट्टी में मोटी सफेद मुड़ी लट" },
+    { "id": "cut_seedling",   "icon": "✂️", "en": "Young plants cut at the base",   "hi": "छोटे पौधे नीचे से कटे हुए" },
+    { "id": "sticky",         "icon": "💧", "en": "Sticky, shiny drops",            "hi": "चिपचिपी, चमकदार बूँदें" },
+    { "id": "white_powder",   "icon": "⚪", "en": "White powder or fluff",          "hi": "सफेद पाउडर या रोएँ" },
+    { "id": "white_pustules", "icon": "🫧", "en": "White raised blisters",          "hi": "सफेद उभरे फफोले" },
+    { "id": "brown_spots",    "icon": "🟤", "en": "Brown or black spots",           "hi": "भूरे या काले धब्बे" },
+    { "id": "ring_spots",     "icon": "🎯", "en": "Spots with rings",               "hi": "छल्ले वाले धब्बे" },
+    { "id": "rust",           "icon": "🟠", "en": "Orange or yellow powdery stripes", "hi": "नारंगी या पीली पाउडर जैसी धारियाँ" },
+    { "id": "yellowing",      "icon": "🟡", "en": "Leaves turning yellow",          "hi": "पत्ते पीले पड़ना" },
+    { "id": "yellow_mosaic",  "icon": "🟨", "en": "Yellow-green patchy leaves",     "hi": "पीले-हरे चितकबरे पत्ते" },
+    { "id": "curling",        "icon": "🌀", "en": "Leaves curling",                 "hi": "पत्ते मुड़ना" },
+    { "id": "wilting",        "icon": "🥀", "en": "Wilting or drooping",            "hi": "पौधा मुरझाना या लटकना" },
+    { "id": "dry_patches",    "icon": "🏜️", "en": "Plants drying in patches",       "hi": "खेत में जगह-जगह पौधे सूखना" },
+    { "id": "dead_heart",     "icon": "🎋", "en": "Central shoot dried up",         "hi": "बीच की कोंपल सूख गई" },
+    { "id": "stem_rot",       "icon": "🍄", "en": "Rotting stem or fungus at base", "hi": "तने पर सड़न या फफूंद" },
+    { "id": "black_powder",   "icon": "⚫", "en": "Black powder in ears",           "hi": "बाली में काला चूर्ण" },
+    { "id": "deformed",       "icon": "🌸", "en": "Deformed flowers or ears",       "hi": "फूल या बाली बिगड़ी हुई" },
+    { "id": "frost_burn",     "icon": "❄️", "en": "Leaves burnt after a cold night", "hi": "ठंडी रात के बाद पत्ते झुलसे" }
+  ],
+  "contacts": [
+    { "en": "Kisan Call Centre (free, 6 am–10 pm)", "hi": "किसान कॉल सेंटर (मुफ़्त, सुबह 6 – रात 10)", "tel": "18001801551" }
+  ]
+}

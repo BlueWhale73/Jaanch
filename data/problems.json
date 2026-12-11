@@ -1,0 +1,379 @@
+{
+  "meta": {
+    "status": "SEED",
+    "note": "Pest and disease guide for Jhunjhunu crops, written from standard Rajasthan crop-protection practice. Not yet checked by an expert. Active ingredients are names to ask for, not doses. The printed label and the KVK / Agriculture Supervisor always decide."
+  },
+  "problems": [
+    {
+      "id": "mustard_aphid", "crops": ["mustard"], "type": "insect",
+      "en": "Aphid (Mahu / Chepa)", "hi": "माहू / चेपा",
+      "parts": ["flower", "pod", "leaf"], "tags": ["insects", "sticky", "curling", "yellowing", "deformed"],
+      "months": [12, 1, 2], "risk": "mustard_aphid", "regPests": ["Aphid"],
+      "what": { "en": "Tiny green-grey insects crowd on flower heads, pods and tender tips and suck sap. Pods stay small and seed falls.",
+                "hi": "हरे-भूरे छोटे कीड़े फूलों, फलियों और कोमल सिरों पर झुंड में बैठकर रस चूसते हैं। फलियाँ छोटी रहती हैं, दाना कम बनता है।" },
+      "steps": {
+        "en": ["Break off and destroy the first infested tips early.", "Put up yellow sticky traps.", "Protect ladybird beetles – they eat aphids.", "If you must spray, do it after 3 pm when bees have left the flowers."],
+        "hi": ["शुरू में जिन टहनियों पर कीड़े दिखें, उन्हें तोड़कर नष्ट करें।", "पीले चिपचिपे ट्रैप लगाएँ।", "लेडीबर्ड (सोन पंखी) भृंग को न मारें – ये माहू खाते हैं।", "दवा छिड़कनी ही हो तो दोपहर 3 बजे के बाद, जब मधुमक्खियाँ चली जाएँ।"]
+      },
+      "threshold": { "en": "Spray only if 10% of plants have aphids, or about 26–28 aphids on the top 10 cm of the main shoot.",
+                     "hi": "दवा तभी जब 10% पौधों पर माहू हो, या मुख्य टहनी के ऊपर 10 सेमी पर लगभग 26–28 माहू हों।" },
+      "actives": ["Dimethoate 30% EC", "Oxydemeton-methyl 25% EC", "Imidacloprid 17.8% SL"]
+    },
+    {
+      "id": "mustard_white_rust", "crops": ["mustard"], "type": "disease",
+      "en": "White rust", "hi": "सफेद रतुआ",
+      "parts": ["leaf", "flower"], "tags": ["white_pustules", "deformed", "white_powder"],
+      "months": [12, 1, 2], "risk": "white_rust", "regPests": ["White rust"],
+      "what": { "en": "White raised blisters under the leaves. Flower stalks swell and twist (\"stag head\"). Spreads fast in cool, damp weather.",
+                "hi": "पत्तों के नीचे सफेद उभरे फफोले। फूल की डंडी फूलकर टेढ़ी हो जाती है। ठंडे, नम मौसम में तेज़ी से फैलता है।" },
+      "steps": {
+        "en": ["Remove and burn badly affected plants.", "Do not over-irrigate; avoid water standing in the field.", "Next season, sow on time and use treated seed."],
+        "hi": ["ज़्यादा बीमार पौधे उखाड़कर जला दें।", "ज़्यादा सिंचाई न करें, खेत में पानी न रुकने दें।", "अगली बार समय पर बुवाई करें और उपचारित बीज लें।"]
+      },
+      "threshold": { "en": "Act at the first blisters if cool, foggy or damp weather is forecast.", "hi": "ठंडा, कोहरे या नमी वाला मौसम हो तो पहले फफोले दिखते ही कदम उठाएँ।" },
+      "actives": ["Metalaxyl 8% + Mancozeb 64% WP", "Mancozeb 75% WP"]
+    },
+    {
+      "id": "mustard_alternaria", "crops": ["mustard"], "type": "disease",
+      "en": "Alternaria blight (Jhulsa)", "hi": "झुलसा (अल्टरनेरिया)",
+      "parts": ["leaf", "pod"], "tags": ["brown_spots", "ring_spots", "yellowing"],
+      "months": [12, 1, 2], "risk": "alternaria", "regPests": ["Alternaria blight", "Leaf blight"],
+      "what": { "en": "Dark brown round spots with rings on leaves and pods. Leaves dry early, pods shrivel.",
+                "hi": "पत्तों और फलियों पर छल्लेदार गहरे भूरे गोल धब्बे। पत्ते जल्दी सूखते हैं, फलियाँ सिकुड़ जाती हैं।" },
+      "steps": {
+        "en": ["Pick off and destroy lower spotted leaves.", "Keep good spacing so air moves.", "Use clean, treated seed next season."],
+        "hi": ["नीचे के धब्बेदार पत्ते तोड़कर नष्ट करें।", "पौधों में सही दूरी रखें ताकि हवा चले।", "अगली बार साफ़, उपचारित बीज लें।"]
+      },
+      "threshold": { "en": "Act when spots appear and rain or dew is expected.", "hi": "धब्बे दिखें और बारिश या ओस की संभावना हो तो कदम उठाएँ।" },
+      "actives": ["Mancozeb 75% WP"]
+    },
+    {
+      "id": "mustard_stem_rot", "crops": ["mustard"], "type": "disease",
+      "en": "Stem rot (Sclerotinia)", "hi": "तना सड़न",
+      "parts": ["stem"], "tags": ["stem_rot", "wilting", "white_powder"],
+      "months": [1, 2], "risk": null, "regPests": ["Stem rot"],
+      "what": { "en": "Wet-looking patches on the stem, then white cotton-like fungus. Stem becomes hollow with black seed-like bodies inside. Plant dries.",
+                "hi": "तने पर गीले-से धब्बे, फिर सफेद रुई जैसी फफूंद। तना अंदर से खोखला, उसमें काले दाने जैसे पिंड। पौधा सूख जाता है।" },
+      "steps": {
+        "en": ["Pull out and burn affected plants with the black bodies.", "Deep ploughing in summer.", "Rotate with wheat or barley; avoid mustard on the same field every year."],
+        "hi": ["बीमार पौधे काले पिंडों सहित उखाड़कर जला दें।", "गर्मी में गहरी जुताई करें।", "फसल बदलें – हर साल उसी खेत में सरसों न बोएँ।"]
+      },
+      "threshold": null,
+      "actives": ["Carbendazim 50% WP"]
+    },
+    {
+      "id": "mustard_painted_bug", "crops": ["mustard"], "type": "insect",
+      "en": "Painted bug", "hi": "चितकबरा कीड़ा (पेंटेड बग)",
+      "parts": ["leaf", "pod"], "tags": ["bugs_colored", "wilting", "yellowing"],
+      "months": [10, 11, 3], "risk": null, "regPests": ["Painted bug"],
+      "what": { "en": "Black bugs with orange-red stripes suck sap from young seedlings (Oct–Nov) and from pods at harvest (March).",
+                "hi": "काले रंग पर नारंगी-लाल धारियों वाले कीड़े छोटे पौधों (अक्टूबर–नवंबर) और कटाई के समय फलियों (मार्च) का रस चूसते हैं।" },
+      "steps": {
+        "en": ["Give the first irrigation 3–4 weeks after sowing.", "Harvest and thresh quickly; do not leave the crop lying in the field."],
+        "hi": ["बुवाई के 3–4 सप्ताह बाद पहली सिंचाई करें।", "कटाई और गहाई जल्दी करें, फसल खेत में पड़ी न छोड़ें।"]
+      },
+      "threshold": { "en": "Act if many seedlings are dying.", "hi": "जब कई छोटे पौधे मरने लगें तब कदम उठाएँ।" },
+      "actives": [],
+      "activesNote": { "en": "Ask KVK which registered insecticide to use.", "hi": "कौन सी पंजीकृत दवा लें, KVK से पूछें।" }
+    },
+    {
+      "id": "frost", "crops": ["mustard", "gram", "wheat"], "type": "weather",
+      "en": "Frost injury (Pala)", "hi": "पाला",
+      "parts": ["leaf", "flower", "pod"], "tags": ["frost_burn", "wilting", "yellowing"],
+      "months": [12, 1], "risk": "frost", "regPests": [],
+      "what": { "en": "After a very cold, clear night, leaves, flowers and pods look burnt, papery white or brown.",
+                "hi": "बहुत ठंडी, साफ़ रात के बाद पत्ते, फूल और फलियाँ झुलसी हुई, कागज़ जैसी सफेद या भूरी दिखती हैं।" },
+      "steps": {
+        "en": ["When frost is forecast, give a light irrigation in the evening.", "Make smoke at the field edge around midnight (with care).", "No pesticide helps here."],
+        "hi": ["पाले की संभावना हो तो शाम को हल्की सिंचाई करें।", "आधी रात के आसपास खेत की मेड़ पर (सावधानी से) धुआँ करें।", "यहाँ कोई कीटनाशक काम नहीं करता।"]
+      },
+      "threshold": null, "actives": [],
+      "activesNote": { "en": "This is weather damage, not a pest. Do not buy pesticide for it.", "hi": "यह मौसम का नुकसान है, कीड़ा नहीं। इसके लिए कीटनाशक न खरीदें।" }
+    },
+    {
+      "id": "wheat_termite", "crops": ["wheat", "gram", "groundnut"], "type": "insect",
+      "en": "Termite (Deemak)", "hi": "दीमक",
+      "parts": ["root"], "tags": ["dry_patches", "wilting", "yellowing"],
+      "months": [11, 12, 2, 3, 9, 10], "risk": "termite", "regPests": ["Termite"],
+      "what": { "en": "Plants dry in patches and pull out easily. Roots are eaten; you may see termites or mud tunnels.",
+                "hi": "जगह-जगह पौधे सूखते हैं और आसानी से उखड़ जाते हैं। जड़ें खाई हुई, दीमक या मिट्टी की सुरंगें दिख सकती हैं।" },
+      "steps": {
+        "en": ["Use only well-rotted manure – raw dung attracts termites.", "Irrigate on time; dry soil makes it worse.", "Remove old crop stubble and termite mounds near the field."],
+        "hi": ["सिर्फ़ अच्छी सड़ी खाद डालें – कच्चा गोबर दीमक बुलाता है।", "समय पर सिंचाई करें, सूखी मिट्टी में नुकसान बढ़ता है।", "पुरानी फसल के ठूँठ और खेत के पास की बाँबी हटाएँ।"]
+      },
+      "threshold": null,
+      "actives": ["Chlorpyriphos 20% EC"],
+      "activesNote": { "en": "Usually as seed treatment or with irrigation water, as the label says.", "hi": "आमतौर पर बीज उपचार या सिंचाई के पानी के साथ – लेबल के अनुसार।" }
+    },
+    {
+      "id": "wheat_rust", "crops": ["wheat"], "type": "disease",
+      "en": "Rust (Gerui)", "hi": "रतुआ / गेरुई",
+      "parts": ["leaf"], "tags": ["rust", "yellowing"],
+      "months": [1, 2, 3], "risk": "wheat_rust", "regPests": ["Rust"],
+      "what": { "en": "Yellow or orange powder in stripes or spots on leaves. It rubs off on your fingers.",
+                "hi": "पत्तों पर पीली या नारंगी पाउडर जैसी धारियाँ या धब्बे। उँगली पर रगड़ने से रंग लग जाता है।" },
+      "steps": {
+        "en": ["Walk the field every week from January.", "Grow resistant varieties next season.", "Do not give too much urea."],
+        "hi": ["जनवरी से हर हफ़्ते खेत देखें।", "अगली बार रोग-रोधी किस्म बोएँ।", "यूरिया ज़्यादा न डालें।"]
+      },
+      "threshold": { "en": "Act as soon as rust stripes are seen.", "hi": "रतुआ की धारियाँ दिखते ही कदम उठाएँ।" },
+      "actives": ["Propiconazole 25% EC", "Tebuconazole 25.9% EC", "Mancozeb 75% WP"]
+    },
+    {
+      "id": "wheat_aphid", "crops": ["wheat"], "type": "insect",
+      "en": "Aphid (Mahu)", "hi": "माहू",
+      "parts": ["leaf", "flower"], "tags": ["insects", "sticky", "yellowing"],
+      "months": [1, 2, 3], "risk": "mustard_aphid", "regPests": ["Aphid"],
+      "what": { "en": "Small green insects on leaves and ears suck sap; ears stay light.",
+                "hi": "पत्तों और बालियों पर छोटे हरे कीड़े रस चूसते हैं, बाली हल्की रह जाती है।" },
+      "steps": {
+        "en": ["Protect ladybird beetles.", "Yellow sticky traps.", "Spray only if many ears are covered."],
+        "hi": ["लेडीबर्ड भृंग को बचाएँ।", "पीले चिपचिपे ट्रैप लगाएँ।", "दवा तभी जब बहुत सी बालियाँ ढकी हों।"]
+      },
+      "threshold": { "en": "About 10–15 aphids per ear.", "hi": "हर बाली पर लगभग 10–15 माहू।" },
+      "actives": ["Dimethoate 30% EC"]
+    },
+    {
+      "id": "wheat_loose_smut", "crops": ["wheat"], "type": "disease",
+      "en": "Loose smut (Kandua)", "hi": "कंडुआ (अनावृत कंडवा)",
+      "parts": ["flower"], "tags": ["black_powder", "deformed"],
+      "months": [2, 3], "risk": null, "regPests": ["Loose smut"],
+      "what": { "en": "Ears come out full of black powder instead of grain. Wind spreads it to healthy plants.",
+                "hi": "बाली में दाने की जगह काला चूर्ण निकलता है। हवा इसे स्वस्थ पौधों तक ले जाती है।" },
+      "steps": {
+        "en": ["Cover sick ears with a bag, pull them out and bury or burn – before the powder blows.", "Next season use certified seed and treat seed before sowing."],
+        "hi": ["बीमार बाली पर थैला चढ़ाकर उखाड़ें और गाड़ दें या जला दें – चूर्ण उड़ने से पहले।", "अगली बार प्रमाणित बीज लें और बुवाई से पहले बीज उपचार करें।"]
+      },
+      "threshold": null,
+      "actives": ["Carbendazim 50% WP", "Tebuconazole 25.9% EC"],
+      "activesNote": { "en": "For seed treatment before the next sowing – spraying now does not cure it.", "hi": "अगली बुवाई से पहले बीज उपचार के लिए – अभी छिड़काव से ठीक नहीं होता।" }
+    },
+    {
+      "id": "gram_pod_borer", "crops": ["gram"], "type": "insect",
+      "en": "Pod borer (Chana ki illi)", "hi": "फली छेदक (चने की इल्ली)",
+      "parts": ["pod", "flower", "leaf"], "tags": ["caterpillar", "holes"],
+      "months": [1, 2, 3], "risk": "pod_borer", "regPests": ["Pod borer"],
+      "what": { "en": "Green-brown caterpillars eat leaves, then bore into pods with half their body outside.",
+                "hi": "हरी-भूरी इल्लियाँ पहले पत्ते खाती हैं, फिर फली में छेद कर आधी अंदर घुस जाती हैं।" },
+      "steps": {
+        "en": ["Put 5 pheromone traps per hectare to watch moth numbers.", "Fix 20 T-shaped bird perches per hectare.", "Shake plants over a cloth and destroy the caterpillars."],
+        "hi": ["प्रति हेक्टेयर 5 फेरोमोन ट्रैप लगाकर पतंगों पर नज़र रखें।", "प्रति हेक्टेयर 20 'T' आकार की पक्षी-बैठक लगाएँ।", "पौधों को कपड़े के ऊपर हिलाकर इल्लियाँ गिराएँ और नष्ट करें।"]
+      },
+      "threshold": { "en": "1–2 caterpillars per metre of row, or 4–5 moths per trap for 2–3 nights.", "hi": "हर मीटर कतार में 1–2 इल्ली, या 2–3 रात तक हर ट्रैप में 4–5 पतंगे।" },
+      "actives": ["Emamectin benzoate 5% SG", "Indoxacarb 14.5% SC", "Chlorantraniliprole 18.5% SC"]
+    },
+    {
+      "id": "gram_wilt", "crops": ["gram"], "type": "disease",
+      "en": "Wilt (Ukatha)", "hi": "उकठा",
+      "parts": ["root"], "tags": ["wilting", "dry_patches", "yellowing"],
+      "months": [11, 12, 1, 2], "risk": null, "regPests": ["Wilt"],
+      "what": { "en": "Plants droop and dry in patches. Split the root: it is brown or black inside.",
+                "hi": "पौधे जगह-जगह लटककर सूखते हैं। जड़ चीरें तो अंदर भूरी या काली दिखती है।" },
+      "steps": {
+        "en": ["No spray cures it once plants wilt.", "Next season: resistant variety, seed treatment, deep summer ploughing.", "Do not grow gram on the same field every year."],
+        "hi": ["पौधा मुरझाने के बाद कोई छिड़काव ठीक नहीं करता।", "अगली बार: रोग-रोधी किस्म, बीज उपचार, गर्मी में गहरी जुताई।", "हर साल उसी खेत में चना न बोएँ।"]
+      },
+      "threshold": null,
+      "actives": ["Carbendazim 50% WP"],
+      "activesNote": { "en": "Seed treatment before sowing (with Trichoderma), not a spray.", "hi": "बुवाई से पहले बीज उपचार (ट्राइकोडर्मा के साथ), छिड़काव नहीं।" }
+    },
+    {
+      "id": "gram_cutworm", "crops": ["gram"], "type": "insect",
+      "en": "Cutworm (Katua)", "hi": "कटुआ",
+      "parts": ["stem"], "tags": ["cut_seedling", "caterpillar"],
+      "months": [11, 12], "risk": null, "regPests": ["Cut worm"],
+      "what": { "en": "Young plants are cut at the base at night. Grey caterpillars hide in the soil by day.",
+                "hi": "रात में छोटे पौधे नीचे से कट जाते हैं। दिन में भूरी-सलेटी इल्लियाँ मिट्टी में छिपी रहती हैं।" },
+      "steps": {
+        "en": ["Dig near cut plants in the morning and destroy caterpillars.", "Keep the field free of weeds.", "Deep ploughing before sowing."],
+        "hi": ["सुबह कटे पौधों के पास मिट्टी खोदकर इल्लियाँ नष्ट करें।", "खेत को खरपतवार से साफ़ रखें।", "बुवाई से पहले गहरी जुताई करें।"]
+      },
+      "threshold": null,
+      "actives": ["Chlorpyriphos 20% EC"]
+    },
+    {
+      "id": "bajra_downy_mildew", "crops": ["bajra"], "type": "disease",
+      "en": "Downy mildew / Green ear (Jogia)", "hi": "हरित बाली / जोगिया",
+      "parts": ["leaf", "flower"], "tags": ["yellowing", "white_powder", "deformed"],
+      "months": [7, 8, 9], "risk": "downy_mildew", "regPests": ["Downy mildew"],
+      "what": { "en": "Yellow streaks on leaves with white fluff underneath. The ear turns into a green leafy mass with no grain.",
+                "hi": "पत्तों पर पीली धारियाँ, नीचे सफेद रोएँ। बाली दानों की जगह हरी पत्तियों जैसी बन जाती है।" },
+      "steps": {
+        "en": ["Pull out and destroy sick plants early, before they spread it.", "Next season use resistant hybrid and treated seed."],
+        "hi": ["बीमार पौधे जल्दी उखाड़कर नष्ट करें, इससे पहले कि रोग फैले।", "अगली बार रोग-रोधी संकर किस्म और उपचारित बीज लें।"]
+      },
+      "threshold": null,
+      "actives": ["Metalaxyl 8% + Mancozeb 64% WP"]
+    },
+    {
+      "id": "bajra_ergot", "crops": ["bajra"], "type": "disease",
+      "en": "Ergot (Chepa)", "hi": "अरगट / चेपा",
+      "parts": ["flower"], "tags": ["sticky", "black_powder"],
+      "months": [8, 9], "risk": "ergot", "regPests": ["Ergot"],
+      "what": { "en": "Sticky honey-like pink drops come out of the ear during flowering; later hard dark bodies replace grain. Poisonous to people and animals.",
+                "hi": "फूल आने पर बाली से शहद जैसी चिपचिपी गुलाबी बूँदें निकलती हैं, बाद में दाने की जगह सख्त काले पिंड। इंसान और पशु के लिए ज़हरीला।" },
+      "steps": {
+        "en": ["Before sowing, put seed in 10% salt water and throw away what floats.", "Remove and destroy sick ears.", "Never feed ergot grain to people or animals."],
+        "hi": ["बुवाई से पहले बीज 10% नमक के पानी में डालें, जो ऊपर तैरे उसे फेंक दें।", "बीमार बालियाँ हटाकर नष्ट करें।", "अरगट वाला दाना इंसान या पशु को कभी न खिलाएँ।"]
+      },
+      "threshold": null, "actives": [],
+      "activesNote": { "en": "Ask KVK if a spray is advised this season.", "hi": "इस मौसम में छिड़काव ज़रूरी है या नहीं, KVK से पूछें।" }
+    },
+    {
+      "id": "bajra_shoot_fly", "crops": ["bajra"], "type": "insect",
+      "en": "Shoot fly / Stem borer", "hi": "तना मक्खी / तना छेदक",
+      "parts": ["stem", "leaf"], "tags": ["dead_heart", "wilting", "holes"],
+      "months": [7, 8], "risk": null, "regPests": ["Shoot fly", "Stem borer"],
+      "what": { "en": "The central shoot of young plants dries up and pulls out easily (\"dead heart\").",
+                "hi": "छोटे पौधों की बीच की कोंपल सूख जाती है और खींचने पर आसानी से निकल आती है (डेड हार्ट)।" },
+      "steps": {
+        "en": ["Sow early with the first good rain.", "Use a slightly higher seed rate and thin out dead-heart plants.", "Remove stubble after harvest."],
+        "hi": ["पहली अच्छी बारिश के साथ जल्दी बुवाई करें।", "बीज थोड़ा ज़्यादा डालें और डेड-हार्ट वाले पौधे निकाल दें।", "कटाई के बाद ठूँठ हटाएँ।"]
+      },
+      "threshold": { "en": "About 10% plants with dead hearts.", "hi": "लगभग 10% पौधों में डेड हार्ट।" },
+      "actives": [],
+      "activesNote": { "en": "Ask KVK which registered insecticide to use.", "hi": "कौन सी पंजीकृत दवा लें, KVK से पूछें।" }
+    },
+    {
+      "id": "white_grub", "crops": ["groundnut", "bajra"], "type": "insect",
+      "en": "White grub (Safed lat)", "hi": "सफेद लट",
+      "parts": ["root"], "tags": ["white_grub", "dry_patches", "wilting"],
+      "months": [6, 7, 8, 9], "risk": "white_grub", "regPests": ["White grub"],
+      "what": { "en": "Fat white C-shaped grubs eat roots and pods underground. Plants dry in patches. Big problem in sandy soils of Shekhawati.",
+                "hi": "मोटी सफेद 'C' आकार की लट ज़मीन के अंदर जड़ें और फलियाँ खाती है। जगह-जगह पौधे सूखते हैं। शेखावाटी की रेतीली ज़मीन में बड़ी समस्या।" },
+      "steps": {
+        "en": ["After the first good monsoon rain, collect beetles at night from khejri, neem and ber trees and destroy them.", "Light traps near the field.", "Deep ploughing in summer exposes grubs to birds."],
+        "hi": ["मानसून की पहली अच्छी बारिश के बाद रात को खेजड़ी, नीम, बेर के पेड़ों से भृंग इकट्ठा कर नष्ट करें।", "खेत के पास लाइट ट्रैप लगाएँ।", "गर्मी में गहरी जुताई से लट पक्षियों को मिलती है।"]
+      },
+      "threshold": { "en": "1 grub per square metre can cause loss.", "hi": "प्रति वर्ग मीटर 1 लट भी नुकसान कर सकती है।" },
+      "actives": ["Chlorpyriphos 20% EC", "Imidacloprid 17.8% SL"],
+      "activesNote": { "en": "Usually as seed treatment before sowing – follow the label.", "hi": "आमतौर पर बुवाई से पहले बीज उपचार – लेबल के अनुसार।" }
+    },
+    {
+      "id": "moong_yellow_mosaic", "crops": ["moong"], "type": "disease",
+      "en": "Yellow mosaic", "hi": "पीला मोज़ेक",
+      "parts": ["leaf"], "tags": ["yellow_mosaic", "yellowing", "whitefly"],
+      "months": [7, 8, 9], "risk": "whitefly", "regPests": ["Whitefly", "Yellow mosaic"],
+      "what": { "en": "Bright yellow and green patches on leaves. A virus carried by whitefly. Sick plants give few pods.",
+                "hi": "पत्तों पर चमकीले पीले-हरे धब्बे। यह वायरस सफेद मक्खी फैलाती है। बीमार पौधे पर फलियाँ कम लगती हैं।" },
+      "steps": {
+        "en": ["Pull out yellow plants early and bury them.", "Yellow sticky traps for whitefly.", "Next season: resistant variety and timely sowing."],
+        "hi": ["पीले पौधे जल्दी उखाड़कर गाड़ दें।", "सफेद मक्खी के लिए पीले चिपचिपे ट्रैप लगाएँ।", "अगली बार: रोग-रोधी किस्म और समय पर बुवाई।"]
+      },
+      "threshold": null, "actives": [],
+      "activesNote": { "en": "No spray cures the virus. Ask KVK about controlling whitefly.", "hi": "कोई दवा वायरस ठीक नहीं करती। सफेद मक्खी की रोकथाम के लिए KVK से पूछें।" }
+    },
+    {
+      "id": "sucking_pests", "crops": ["moong", "guar"], "type": "insect",
+      "en": "Jassid / Whitefly (Tela)", "hi": "हरा तेला / सफेद मक्खी",
+      "parts": ["leaf"], "tags": ["insects", "whitefly", "curling", "yellowing"],
+      "months": [7, 8, 9], "risk": "whitefly", "regPests": ["Jassid", "Whitefly", "Aphid"],
+      "what": { "en": "Tiny green hoppers or white flies under leaves. Leaf edges turn yellow and curl.",
+                "hi": "पत्तों के नीचे छोटे हरे फुदकने वाले कीड़े या सफेद मक्खियाँ। पत्तों के किनारे पीले होकर मुड़ते हैं।" },
+      "steps": {
+        "en": ["Yellow sticky traps.", "Keep field edges free of weeds.", "Spray only if damage is spreading."],
+        "hi": ["पीले चिपचिपे ट्रैप लगाएँ।", "खेत की मेड़ें खरपतवार से साफ़ रखें।", "नुकसान फैल रहा हो तभी दवा।"]
+      },
+      "threshold": null, "actives": [],
+      "activesNote": { "en": "Ask KVK which insecticide is registered for this crop.", "hi": "इस फसल के लिए कौन सी दवा पंजीकृत है, KVK से पूछें।" }
+    },
+    {
+      "id": "moong_leaf_spot", "crops": ["moong"], "type": "disease",
+      "en": "Leaf spot (Cercospora)", "hi": "पत्ती धब्बा",
+      "parts": ["leaf"], "tags": ["brown_spots", "yellowing"],
+      "months": [8, 9], "risk": "leaf_spot_kharif", "regPests": ["Leaf spot"],
+      "what": { "en": "Brown spots with a grey centre and red-brown edge on leaves; leaves fall early.",
+                "hi": "पत्तों पर भूरे धब्बे, बीच में सलेटी और किनारे लाल-भूरे। पत्ते जल्दी गिरते हैं।" },
+      "steps": {
+        "en": ["Remove fallen spotted leaves.", "Do not sow too thick.", "Rotate crops."],
+        "hi": ["गिरे हुए धब्बेदार पत्ते हटाएँ।", "बहुत घनी बुवाई न करें।", "फसल बदलते रहें।"]
+      },
+      "threshold": null,
+      "actives": ["Carbendazim 50% WP", "Mancozeb 75% WP"]
+    },
+    {
+      "id": "moong_pod_borer", "crops": ["moong"], "type": "insect",
+      "en": "Pod borer", "hi": "फली छेदक",
+      "parts": ["flower", "pod"], "tags": ["caterpillar", "holes"],
+      "months": [8, 9], "risk": null, "regPests": ["Pod borer"],
+      "what": { "en": "Caterpillars web flowers together and bore into pods.",
+                "hi": "इल्लियाँ फूलों को जाले से बाँध देती हैं और फलियों में छेद करती हैं।" },
+      "steps": {
+        "en": ["Pheromone traps.", "Bird perches.", "Hand-pick caterpillars in a small field."],
+        "hi": ["फेरोमोन ट्रैप लगाएँ।", "पक्षी-बैठक लगाएँ।", "छोटे खेत में इल्लियाँ हाथ से चुनें।"]
+      },
+      "threshold": null, "actives": [],
+      "activesNote": { "en": "Ask KVK which insecticide is registered for moong.", "hi": "मूँग के लिए कौन सी दवा पंजीकृत है, KVK से पूछें।" }
+    },
+    {
+      "id": "guar_blight", "crops": ["guar"], "type": "disease",
+      "en": "Bacterial blight (Jhulsa)", "hi": "जीवाणु झुलसा",
+      "parts": ["leaf", "stem"], "tags": ["brown_spots", "wilting", "yellowing"],
+      "months": [7, 8, 9], "risk": "bacterial_blight", "regPests": ["Bacterial blight"],
+      "what": { "en": "Wet-looking spots on leaves that turn brown and join up; leaves dry and fall. Spreads in warm, wet weather.",
+                "hi": "पत्तों पर गीले-से धब्बे जो भूरे होकर आपस में मिल जाते हैं; पत्ते सूखकर गिरते हैं। गर्म, नम मौसम में फैलता है।" },
+      "steps": {
+        "en": ["Use disease-free seed.", "Burn plant waste after harvest.", "Do not grow guar on the same field every year."],
+        "hi": ["रोगमुक्त बीज लें।", "कटाई के बाद पौधों का कचरा जला दें।", "हर साल उसी खेत में ग्वार न बोएँ।"]
+      },
+      "threshold": null,
+      "actives": ["Copper oxychloride 50% WP"]
+    },
+    {
+      "id": "guar_powdery_mildew", "crops": ["guar"], "type": "disease",
+      "en": "Powdery mildew (Chhachhya)", "hi": "छाछ्या",
+      "parts": ["leaf"], "tags": ["white_powder"],
+      "months": [9, 10], "risk": null, "regPests": ["Powdery mildew"],
+      "what": { "en": "White powder on leaves and stems, like flour dusted on the plant.",
+                "hi": "पत्तों और तनों पर आटे जैसा सफेद पाउडर।" },
+      "steps": {
+        "en": ["Act early, when the first white patches appear.", "Remove badly covered leaves."],
+        "hi": ["पहले सफेद धब्बे दिखते ही कदम उठाएँ।", "ज़्यादा ढके पत्ते हटा दें।"]
+      },
+      "threshold": null,
+      "actives": ["Sulphur 80% WG"]
+    },
+    {
+      "id": "guar_leaf_spot", "crops": ["guar"], "type": "disease",
+      "en": "Leaf spot (Alternaria)", "hi": "पत्ती धब्बा (अल्टरनेरिया)",
+      "parts": ["leaf"], "tags": ["brown_spots", "ring_spots"],
+      "months": [8, 9], "risk": "leaf_spot_kharif", "regPests": ["Leaf spot"],
+      "what": { "en": "Round brown spots with rings on leaves.", "hi": "पत्तों पर छल्लेदार गोल भूरे धब्बे।" },
+      "steps": {
+        "en": ["Remove spotted leaves.", "Rotate crops."],
+        "hi": ["धब्बेदार पत्ते हटाएँ।", "फसल बदलते रहें।"]
+      },
+      "threshold": null,
+      "actives": ["Mancozeb 75% WP"]
+    },
+    {
+      "id": "groundnut_collar_rot", "crops": ["groundnut"], "type": "disease",
+      "en": "Collar rot", "hi": "गलन (कॉलर रॉट)",
+      "parts": ["stem", "root"], "tags": ["stem_rot", "wilting", "dry_patches"],
+      "months": [6, 7], "risk": null, "regPests": ["Collar rot", "Root rot"],
+      "what": { "en": "Young plants wilt and die; black fungus growth at the base of the stem.",
+                "hi": "छोटे पौधे मुरझाकर मर जाते हैं; तने के नीचे काली फफूंद।" },
+      "steps": {
+        "en": ["Seed treatment before sowing (Trichoderma or fungicide).", "Avoid deep sowing.", "Rotate with bajra."],
+        "hi": ["बुवाई से पहले बीज उपचार (ट्राइकोडर्मा या फफूंदनाशक)।", "बहुत गहरी बुवाई न करें।", "बाजरे के साथ फसल चक्र अपनाएँ।"]
+      },
+      "threshold": null,
+      "actives": ["Carbendazim 50% WP", "Mancozeb 75% WP"],
+      "activesNote": { "en": "As seed treatment, as the label says.", "hi": "बीज उपचार के रूप में, लेबल के अनुसार।" }
+    },
+    {
+      "id": "groundnut_tikka", "crops": ["groundnut"], "type": "disease",
+      "en": "Tikka leaf spot", "hi": "टिक्का",
+      "parts": ["leaf"], "tags": ["brown_spots", "yellowing"],
+      "months": [8, 9, 10], "risk": "leaf_spot_kharif", "regPests": ["Tikka (leaf spot)", "Leaf spot"],
+      "what": { "en": "Dark brown round spots, often with a yellow ring, on leaves. Leaves fall and pods stay small.",
+                "hi": "पत्तों पर गहरे भूरे गोल धब्बे, अक्सर पीले घेरे के साथ। पत्ते गिरते हैं, फलियाँ छोटी रहती हैं।" },
+      "steps": {
+        "en": ["Remove crop waste after harvest.", "Rotate crops.", "Act when spots spread to upper leaves."],
+        "hi": ["कटाई के बाद फसल का कचरा हटाएँ।", "फसल बदलते रहें।", "धब्बे ऊपर के पत्तों तक फैलें तो कदम उठाएँ।"]
+      },
+      "threshold": null,
+      "actives": ["Mancozeb 75% WP", "Carbendazim 50% WP", "Tebuconazole 25.9% EC", "Propiconazole 25% EC"]
+    }
+  ]
+}
